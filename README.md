@@ -31,7 +31,28 @@ sudo apt install ./starden_1.0.1_amd64.deb
 tar xzf starden-1.0.1-x86_64.tar.gz && ./Starden/bin/Starden
 ```
 
-Check a download against [SHA256SUMS.txt](SHA256SUMS.txt): `sha256sum -c SHA256SUMS.txt --ignore-missing` (or, in the `packages` folder, `sha256sum -c SHA256SUMS.txt`).
+Checksums and VirusTotal reports for every file: see [below](#checksums-and-virus-scans).
+
+## Checksums and virus scans
+
+Each package was uploaded to [VirusTotal](https://www.virustotal.com) on 26 December 2026. The number is how many
+antivirus engines flagged the file (none did); the link opens the full report. The `.tar.gz` files hold the same
+programs as the `.rpm` and `.deb` and weren't uploaded separately, so they show only their checksum.
+
+| File | SHA-256 | VirusTotal |
+|---|---|---|
+| `starden-1.0.1-1.x86_64.rpm` | `b47d55a414c66e46064b52a31da3381fa93db211c9cb85d46d341f62959b090d` | [0 / 58 engines](https://www.virustotal.com/gui/file/b47d55a414c66e46064b52a31da3381fa93db211c9cb85d46d341f62959b090d) |
+| `starden_1.0.1_amd64.deb` | `85be93a0438a66360d7beba244eb71f7c58755c08b77554738f3e2a759dd4735` | [0 / 57 engines](https://www.virustotal.com/gui/file/85be93a0438a66360d7beba244eb71f7c58755c08b77554738f3e2a759dd4735) |
+| `starden-1.0.1-x86_64.tar.gz` | `36e117a2bc6abbdc6621e886cd6b951c4f9086d5681fa089766a2f5644c75e7d` | not uploaded |
+| `starden-light-1.0.1-1.x86_64.rpm` | `ffba9e4d5d1b99921471fb4194845cf5425d1056f9aaec3bee47c633f157bdc1` | [0 / 59 engines](https://www.virustotal.com/gui/file/ffba9e4d5d1b99921471fb4194845cf5425d1056f9aaec3bee47c633f157bdc1) |
+| `starden-light_1.0.1_amd64.deb` | `f923c19270027e39232b4cf5d4a7018c1498ffcea54f5045c8176f153e7673c6` | [0 / 42 engines](https://www.virustotal.com/gui/file/f923c19270027e39232b4cf5d4a7018c1498ffcea54f5045c8176f153e7673c6) |
+| `starden-light-1.0.1-x86_64.tar.gz` | `971cd035e7cf6c50b3b8a5875da23cfba0b8bcae99ff3fb4f057dc6686a46221` | not uploaded |
+| `starden-cli-1.0.1-1.x86_64.rpm` | `b1261f76908705b87553765dc717d1fd9fa09577c2485876a09b0d92185c60ec` | [0 / 62 engines](https://www.virustotal.com/gui/file/b1261f76908705b87553765dc717d1fd9fa09577c2485876a09b0d92185c60ec) |
+| `starden-cli_1.0.1_amd64.deb` | `76e7c900951df56b366e33765fd6b2ce2fb43c55f2e77323d37f2b6cf3f49219` | [0 / 59 engines](https://www.virustotal.com/gui/file/76e7c900951df56b366e33765fd6b2ce2fb43c55f2e77323d37f2b6cf3f49219) |
+| `starden-cli-1.0.1-x86_64.tar.gz` | `743ae6884310e2eba6e6d4e3ce47f85deafe7084440f5cc726f2aa292a2c7629` | not uploaded |
+
+Check a download: `sha256sum <file>` and compare with the table, or run `sha256sum -c SHA256SUMS.txt` in the
+`packages` folder.
 
 ## What it does
 
