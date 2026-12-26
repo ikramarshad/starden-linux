@@ -1,0 +1,28 @@
+Starden for Linux includes these third-party components. Each stays under its own licence.
+
+Java runtime (full and cli packages only)
+  Eclipse Temurin / OpenJDK 21 ......... GPL v2 with the Classpath Exception (licence texts in runtime/legal/)
+
+Kotlin and Compose
+  Kotlin standard library, kotlinx.coroutines, kotlinx.datetime, kotlinx.serialization,
+  atomicfu, annotations ................. Apache License 2.0
+  Compose Multiplatform (runtime, ui, foundation, animation, material, material3, icons),
+  AndroidX collection, lifecycle, savedstate, annotation ... Apache License 2.0
+  Skiko / Skia .......................... Apache License 2.0 / BSD 3-Clause
+  JetBrains Runtime API (jbr-api) ....... Apache License 2.0
+  JSpecify .............................. Apache License 2.0
+
+Media, documents and system access
+  OpenJFX (javafx-base, graphics, media, swing) ... GPL v2 with the Classpath Exception
+  Apache PDFBox, FontBox, PDFBox-IO ..... Apache License 2.0
+  Apache Commons Logging ................ Apache License 2.0
+  JNA, JNA Platform ..................... Apache License 2.0 (dual-licensed with LGPL 2.1)
+  LWJGL, LWJGL NFD ...................... BSD 3-Clause / zlib (Native File Dialog)
+
+Cryptography
+  Bouncy Castle (bcprov, Argon2 classes only) ... MIT-style Bouncy Castle Licence
+  Argon2 reference implementation (libargon2) ... CC0 1.0 / Apache License 2.0
+
+Full licence texts: https://www.apache.org/licenses/LICENSE-2.0, https://openjdk.org/legal/gplv2+ce.html,
+https://www.bouncycastle.org/licence.html, https://github.com/P-H-C/phc-winner-argon2/blob/master/LICENSE,
+https://www.lwjgl.org/license, https://github.com/java-native-access/jna/blob/master/LICENSE.

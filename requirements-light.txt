@@ -1,0 +1,18 @@
+# What Starden light (the version without its own Java) needs from the system.
+# The .rpm and .deb declare these, so dnf and apt install them by themselves; this list is for the .tar.gz.
+# Package names: Red Hat Enterprise Linux 9/10, Rocky, Alma, Fedora  |  Debian, Ubuntu
+
+java >= 21          # java-21-openjdk (not only -headless)     | openjdk-21-jre      (Java 25 works too)
+glibc >= 2.29       # part of the system                        | libc6               (RHEL 9 has 2.34)
+libX11, libXext, libXi, libXrender, libXtst   # X11 or XWayland  | libx11-6 libxext6 libxi6 libxrender1 libxtst6
+alsa-lib            # sound                                      | libasound2
+fontconfig, freetype                                             | libfontconfig1 libfreetype6
+
+# Recommended
+gtk3 >= 3.8         # gtk3, for videos and sound in the app      | libgtk-3-0
+mesa-libGL          # faster drawing; without it, drawn by the processor   | libgl1
+zenity or kdialog   # the desktop's own file dialogs             | zenity / kdialog
+ffmpeg libraries    # MP4/H.264 video and AAC sound in the app. Red Hat/Rocky/Alma: ffmpeg-libs from RPM Fusion
+                    # (not in Red Hat's own repositories). Ubuntu/Debian: libavcodec60 or 61 (usually present).
+
+# Not needed: internet, an account, a server. Everything else (JavaFX, Skia, the Argon2 library) is inside the package.

@@ -1,0 +1,17 @@
+Starden for Linux (free version)
+Copyright (c) 2026 ikramarshad. All rights reserved.
+
+You may download, install and use the Starden packages published in this repository's Releases, free of charge,
+for personal and commercial use, and share the unchanged packages with others.
+
+You may not sell the packages, change them, reverse engineer them except where the law allows it, or publish
+modified versions.
+
+The packages include third-party open-source components (OpenJDK, Kotlin, Compose Multiplatform, Skia, JavaFX,
+JNA, Bouncy Castle, PDFBox, Argon2 and others) under their own licences, which are listed in
+THIRD-PARTY-NOTICES.txt and inside the packages.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING LOSS OF DATA, ARISING FROM THE USE OF THE
+SOFTWARE. Keep copies of important files.
