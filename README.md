@@ -8,16 +8,16 @@ tracking, no ads. A vault made on Linux also opens in Starden on Windows and And
 <p align="center"><img src="screenshots/05-vault.png" alt="An open Starden vault with a folder, a text file and a photo" width="760"></p>
 
 - **Version:** 1.0.1 · **License:** free to use, see [LICENSE](LICENSE) · **Source code:** on request, see [below](#source-code)
-- **Download:** [Releases](../../releases) (`.rpm`, `.deb` and portable `.tar.gz`)
+- **Download:** the [packages](packages) folder (`.rpm`, `.deb` and portable `.tar.gz`), direct links below
 - **Tested on:** Red Hat Enterprise Linux 9 and 10 (Rocky Linux 9 and 10), Ubuntu 24.04
 
 ## Which download?
 
-| You want | Pick | Size |
+| You want | Pick | Download |
 |---|---|---|
-| The app, nothing else to install | **starden** (full): carries its own Java | ~85 MB |
-| The app, using the system's Java 21+ | **starden-light**: see [requirements-light.txt](requirements-light.txt) | ~50 MB |
-| A server or a terminal, no screen | **starden-cli**: command line only | ~21 MB |
+| The app, nothing else to install | **starden** (full): carries its own Java, ~85 MB | [.rpm](https://github.com/ikramarshad/starden-linux/raw/main/packages/full/starden-1.0.1-1.x86_64.rpm) · [.deb](https://github.com/ikramarshad/starden-linux/raw/main/packages/full/starden_1.0.1_amd64.deb) · [.tar.gz](https://github.com/ikramarshad/starden-linux/raw/main/packages/full/starden-1.0.1-x86_64.tar.gz) |
+| The app, using the system's Java 21+ | **starden-light**: ~50 MB, see [requirements-light.txt](requirements-light.txt) | [.rpm](https://github.com/ikramarshad/starden-linux/raw/main/packages/light/starden-light-1.0.1-1.x86_64.rpm) · [.deb](https://github.com/ikramarshad/starden-linux/raw/main/packages/light/starden-light_1.0.1_amd64.deb) · [.tar.gz](https://github.com/ikramarshad/starden-linux/raw/main/packages/light/starden-light-1.0.1-x86_64.tar.gz) |
+| A server or a terminal, no screen | **starden-cli**: command line only, ~21 MB | [.rpm](https://github.com/ikramarshad/starden-linux/raw/main/packages/command-line/starden-cli-1.0.1-1.x86_64.rpm) · [.deb](https://github.com/ikramarshad/starden-linux/raw/main/packages/command-line/starden-cli_1.0.1_amd64.deb) · [.tar.gz](https://github.com/ikramarshad/starden-linux/raw/main/packages/command-line/starden-cli-1.0.1-x86_64.tar.gz) |
 
 Each comes as `.rpm` (Red Hat 9+, Rocky, Alma, Fedora), `.deb` (Debian, Ubuntu) and `.tar.gz` (any distribution
 with glibc 2.29 or newer, nothing to install). `starden` and `starden-light` can't be installed together.
@@ -31,7 +31,7 @@ sudo apt install ./starden_1.0.1_amd64.deb
 tar xzf starden-1.0.1-x86_64.tar.gz && ./Starden/bin/Starden
 ```
 
-Check a download against [SHA256SUMS.txt](SHA256SUMS.txt): `sha256sum -c SHA256SUMS.txt --ignore-missing`.
+Check a download against [SHA256SUMS.txt](SHA256SUMS.txt): `sha256sum -c SHA256SUMS.txt --ignore-missing` (or, in the `packages` folder, `sha256sum -c SHA256SUMS.txt`).
 
 ## What it does
 
