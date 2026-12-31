@@ -10,7 +10,7 @@ tracking, no ads. A vault made on Linux also opens in Starden on Windows and And
 - **Version:** 1.0.2 · **License:** free to use, see [LICENSE](LICENSE) · **Source code:** on request, see [below](#source-code)
 - **Download:** the [packages](packages) folder (`.rpm`, `.deb` and portable `.tar.gz`), direct links below
 - **Tested on:** Red Hat Enterprise Linux 9 and 10 (Rocky Linux 9 and 10), Ubuntu 24.04
-- **Older versions:** [1.0.1](https://github.com/ikramarshad/starden-linux/tree/v1.0.1/packages) stays available
+- **Older versions:** [1.0.1](https://github.com/ikramarshad/starden-linux/tree/72650976740efdf38b623b133ef6f06024c5b915/packages) stays available
 
 ## New in 1.0.2
 
