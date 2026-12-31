@@ -7,49 +7,65 @@ tracking, no ads. A vault made on Linux also opens in Starden on Windows and And
 
 <p align="center"><img src="screenshots/05-vault.png" alt="An open Starden vault with a folder, a text file and a photo" width="760"></p>
 
-- **Version:** 1.0.1 · **License:** free to use, see [LICENSE](LICENSE) · **Source code:** on request, see [below](#source-code)
+- **Version:** 1.0.2 · **License:** free to use, see [LICENSE](LICENSE) · **Source code:** on request, see [below](#source-code)
 - **Download:** the [packages](packages) folder (`.rpm`, `.deb` and portable `.tar.gz`), direct links below
 - **Tested on:** Red Hat Enterprise Linux 9 and 10 (Rocky Linux 9 and 10), Ubuntu 24.04
+- **Older versions:** [1.0.1](https://github.com/ikramarshad/starden-linux/tree/v1.0.1/packages) stays available
+
+## New in 1.0.2
+
+Organize files **inside** the vault, without taking them out first:
+
+- **Cut, copy and paste** (Ctrl+X, Ctrl+C, Ctrl+V), also on the right-click menu. A cut only changes the vault's
+  list of files, so it is instant; a copy is encrypted again as a file of its own.
+- **Move to folder:** pick a folder from the vault's folder tree, or make a new one on the way.
+- **File information** (Alt+Enter): name, type, size, also of a whole folder with everything inside it, what a
+  folder holds, where it is, and its date.
+- **Rename** (F2), remove (Delete) and select all (Ctrl+A).
+- The clipboard is Starden's own: file names never reach the desktop's clipboard, and it is emptied when the vault
+  locks.
+- Command line: new `mv`, `cp` and `stat` commands.
+
+Vaults stay compatible: 1.0.1 and 1.0.2 open the same files.
 
 ## Which download?
 
 | You want | Pick | Download |
 |---|---|---|
-| The app, nothing else to install | **starden** (full): carries its own Java, ~85 MB | [.rpm](https://github.com/ikramarshad/starden-linux/raw/main/packages/full/starden-1.0.1-1.x86_64.rpm) · [.deb](https://github.com/ikramarshad/starden-linux/raw/main/packages/full/starden_1.0.1_amd64.deb) · [.tar.gz](https://github.com/ikramarshad/starden-linux/raw/main/packages/full/starden-1.0.1-x86_64.tar.gz) |
-| The app, using the system's Java 21+ | **starden-light**: ~50 MB, see [requirements-light.txt](requirements-light.txt) | [.rpm](https://github.com/ikramarshad/starden-linux/raw/main/packages/light/starden-light-1.0.1-1.x86_64.rpm) · [.deb](https://github.com/ikramarshad/starden-linux/raw/main/packages/light/starden-light_1.0.1_amd64.deb) · [.tar.gz](https://github.com/ikramarshad/starden-linux/raw/main/packages/light/starden-light-1.0.1-x86_64.tar.gz) |
-| A server or a terminal, no screen | **starden-cli**: command line only, ~21 MB | [.rpm](https://github.com/ikramarshad/starden-linux/raw/main/packages/command-line/starden-cli-1.0.1-1.x86_64.rpm) · [.deb](https://github.com/ikramarshad/starden-linux/raw/main/packages/command-line/starden-cli_1.0.1_amd64.deb) · [.tar.gz](https://github.com/ikramarshad/starden-linux/raw/main/packages/command-line/starden-cli-1.0.1-x86_64.tar.gz) |
+| The app, nothing else to install | **starden** (full): carries its own Java, ~85 MB | [.rpm](https://github.com/ikramarshad/starden-linux/raw/main/packages/full/starden-1.0.2-1.x86_64.rpm) · [.deb](https://github.com/ikramarshad/starden-linux/raw/main/packages/full/starden_1.0.2_amd64.deb) · [.tar.gz](https://github.com/ikramarshad/starden-linux/raw/main/packages/full/starden-1.0.2-x86_64.tar.gz) |
+| The app, using the system's Java 21+ | **starden-light**: ~50 MB, see [requirements-light.txt](requirements-light.txt) | [.rpm](https://github.com/ikramarshad/starden-linux/raw/main/packages/light/starden-light-1.0.2-1.x86_64.rpm) · [.deb](https://github.com/ikramarshad/starden-linux/raw/main/packages/light/starden-light_1.0.2_amd64.deb) · [.tar.gz](https://github.com/ikramarshad/starden-linux/raw/main/packages/light/starden-light-1.0.2-x86_64.tar.gz) |
+| A server or a terminal, no screen | **starden-cli**: command line only, ~21 MB | [.rpm](https://github.com/ikramarshad/starden-linux/raw/main/packages/command-line/starden-cli-1.0.2-1.x86_64.rpm) · [.deb](https://github.com/ikramarshad/starden-linux/raw/main/packages/command-line/starden-cli_1.0.2_amd64.deb) · [.tar.gz](https://github.com/ikramarshad/starden-linux/raw/main/packages/command-line/starden-cli-1.0.2-x86_64.tar.gz) |
 
 Each comes as `.rpm` (Red Hat 9+, Rocky, Alma, Fedora), `.deb` (Debian, Ubuntu) and `.tar.gz` (any distribution
 with glibc 2.29 or newer, nothing to install). `starden` and `starden-light` can't be installed together.
 
 ```bash
 # Red Hat / Rocky / Alma / Fedora
-sudo dnf install ./starden-1.0.1-1.x86_64.rpm
+sudo dnf install ./starden-1.0.2-1.x86_64.rpm
 # Debian / Ubuntu
-sudo apt install ./starden_1.0.1_amd64.deb
+sudo apt install ./starden_1.0.2_amd64.deb
 # Portable: unpack anywhere and run
-tar xzf starden-1.0.1-x86_64.tar.gz && ./Starden/bin/Starden
+tar xzf starden-1.0.2-x86_64.tar.gz && ./Starden/bin/Starden
 ```
 
 Checksums and VirusTotal reports for every file: see [below](#checksums-and-virus-scans).
 
 ## Checksums and virus scans
 
-Each package was uploaded to [VirusTotal](https://www.virustotal.com) on 26 December 2026. The number is how many
-antivirus engines flagged the file (none did); the link opens the full report. The `.tar.gz` files hold the same
-programs as the `.rpm` and `.deb` and weren't uploaded separately, so they show only their checksum.
+The VirusTotal results for version 1.0.2 will be added here once the files have been checked. The `.tar.gz` files
+hold the same programs as the `.rpm` and `.deb` and aren't uploaded separately, so they show only their checksum.
 
 | File | SHA-256 | VirusTotal |
 |---|---|---|
-| `starden-1.0.1-1.x86_64.rpm` | `b47d55a414c66e46064b52a31da3381fa93db211c9cb85d46d341f62959b090d` | [0 / 58 engines](https://www.virustotal.com/gui/file/b47d55a414c66e46064b52a31da3381fa93db211c9cb85d46d341f62959b090d) |
-| `starden_1.0.1_amd64.deb` | `85be93a0438a66360d7beba244eb71f7c58755c08b77554738f3e2a759dd4735` | [0 / 57 engines](https://www.virustotal.com/gui/file/85be93a0438a66360d7beba244eb71f7c58755c08b77554738f3e2a759dd4735) |
-| `starden-1.0.1-x86_64.tar.gz` | `36e117a2bc6abbdc6621e886cd6b951c4f9086d5681fa089766a2f5644c75e7d` | not uploaded |
-| `starden-light-1.0.1-1.x86_64.rpm` | `ffba9e4d5d1b99921471fb4194845cf5425d1056f9aaec3bee47c633f157bdc1` | [0 / 59 engines](https://www.virustotal.com/gui/file/ffba9e4d5d1b99921471fb4194845cf5425d1056f9aaec3bee47c633f157bdc1) |
-| `starden-light_1.0.1_amd64.deb` | `f923c19270027e39232b4cf5d4a7018c1498ffcea54f5045c8176f153e7673c6` | [0 / 42 engines](https://www.virustotal.com/gui/file/f923c19270027e39232b4cf5d4a7018c1498ffcea54f5045c8176f153e7673c6) |
-| `starden-light-1.0.1-x86_64.tar.gz` | `971cd035e7cf6c50b3b8a5875da23cfba0b8bcae99ff3fb4f057dc6686a46221` | not uploaded |
-| `starden-cli-1.0.1-1.x86_64.rpm` | `b1261f76908705b87553765dc717d1fd9fa09577c2485876a09b0d92185c60ec` | [0 / 62 engines](https://www.virustotal.com/gui/file/b1261f76908705b87553765dc717d1fd9fa09577c2485876a09b0d92185c60ec) |
-| `starden-cli_1.0.1_amd64.deb` | `76e7c900951df56b366e33765fd6b2ce2fb43c55f2e77323d37f2b6cf3f49219` | [0 / 59 engines](https://www.virustotal.com/gui/file/76e7c900951df56b366e33765fd6b2ce2fb43c55f2e77323d37f2b6cf3f49219) |
-| `starden-cli-1.0.1-x86_64.tar.gz` | `743ae6884310e2eba6e6d4e3ce47f85deafe7084440f5cc726f2aa292a2c7629` | not uploaded |
+| `starden-1.0.2-1.x86_64.rpm` | `e4a1c7f05143143e2b558b3dbfa09407d65bd3f164981ab987218c61597bdb46` | not checked yet |
+| `starden_1.0.2_amd64.deb` | `221b0335a36536e5122f8abf58b2875fe8a376f7645d7f79a825de16e8409edd` | not checked yet |
+| `starden-1.0.2-x86_64.tar.gz` | `ea872b25971a3fa680a22071cf7b2b25ab1156e745cef9813e59b1b1e336eae0` | not uploaded |
+| `starden-light-1.0.2-1.x86_64.rpm` | `e487aaf0f4bb5013aebfeb19272476d05b16ebc45328263815f874c8d9eda16a` | not checked yet |
+| `starden-light_1.0.2_amd64.deb` | `fc41973300c9a05107c9e73301a71d43baf607eb191540a63f352cbb8f8b2c26` | not checked yet |
+| `starden-light-1.0.2-x86_64.tar.gz` | `38bdf2de73f5f4bc1a0ac01071fe918f9b1d0d4e3a8b2949aaf0ecd573c4b7b5` | not uploaded |
+| `starden-cli-1.0.2-1.x86_64.rpm` | `7e6cab9692b11eacc3bc73316742ee2c2ccaffff13b7dbd2ac9090d1878b8cdb` | not checked yet |
+| `starden-cli_1.0.2_amd64.deb` | `53b32f6d6353a21ec714d32478ae9f723b87093c87f7d98a3f47ff7b459ffa31` | not checked yet |
+| `starden-cli-1.0.2-x86_64.tar.gz` | `9a69c3d896924642a3a1270dd61b5184466cd5a2f900897de478e84f4abd678e` | not uploaded |
 
 Check a download: `sha256sum <file>` and compare with the table, or run `sha256sum -c SHA256SUMS.txt` in the
 `packages` folder.
@@ -63,6 +79,7 @@ Check a download: `sha256sum <file>` and compare with the table, or run `sha256s
   every piece of every file is encrypted twice, with AES-256-GCM and ChaCha20-Poly1305. A changed or damaged piece
   is noticed. See [How it works](#how-it-works).
 - **Copy or move** when adding: move deletes the originals only after the vault's copy has been checked.
+- **Organize inside the vault:** cut, copy, paste, move to folder, rename and file information (with folder sizes).
 - **Viewers that never write to the disk:** photos, videos, sound, PDF and text are decrypted in memory only.
 - **Optional recovery key:** off unless you turn it on. It is shown once to print or write down, and opens the vault
   if you forget the passwords. Whoever has the paper can open the vault, so keep it as safe as the vault.
@@ -181,7 +198,7 @@ Work:/> verify
 Work:/> lock
 ```
 
-Other commands: `cd`, `mkdir`, `rm`, `info`, `passwords`, `recoverykey on|new|off`, `openkey` (open with the
+Other commands: `cd`, `mkdir`, `rm`, `mv` (move or rename), `cp` (copy inside the vault), `stat` (size and date), `info`, `passwords`, `recoverykey on|new|off`, `openkey` (open with the
 recovery key), `recover` (save the readable parts of a damaged file), `clear`, `help`, `exit`.
 
 ## Good to know
